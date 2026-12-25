@@ -1,10 +1,10 @@
 # Onur Erbekte
 
-erbekte.onur@gmail.com | [GitHub](https://github.com/onurerbekte) | [LinkedIn](https://www.linkedin.com/in/onur-erbekte-239112419/)
+onur.erbekte.w@gmail.com | [GitHub](https://github.com/onurerbekte) | [LinkedIn](https://www.linkedin.com/in/onur-erbekte-239112419/)
 
 ## Profile
 
-Computer engineering student developing portfolio demos with Codex assistance; seeking freelance, internship and junior opportunities.
+Computer Engineering graduate of Hasan Kalyoncu University with two years of experience at a software company in Germany and experience in e-commerce. Interested in web development, WordPress and automation. Open to freelance and software development opportunities.
 
 ## Education
 
