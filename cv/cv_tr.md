@@ -1,10 +1,10 @@
 # Onur Erbekte
 
-erbekte.onur@gmail.com | [GitHub](https://github.com/onurerbekte) | [LinkedIn](https://www.linkedin.com/in/onur-erbekte-239112419/)
+onur.erbekte.w@gmail.com | [GitHub](https://github.com/onurerbekte) | [LinkedIn](https://www.linkedin.com/in/onur-erbekte-239112419/)
 
 ## Profil
 
-Codex desteğiyle portföy demoları geliştiren bilgisayar mühendisliği öğrencisi; freelance, staj ve junior fırsatlarını hedefliyor.
+Hasan Kalyoncu Üniversitesi Bilgisayar Mühendisliği mezunu. Almanya’da bir yazılım şirketinde iki yıl ve e-ticaret alanında çalışma deneyimi var. Web geliştirme, WordPress ve otomasyon projeleriyle ilgileniyor. Freelance ve yazılım geliştirme fırsatlarına açık.
 
 ## Eğitim
 
